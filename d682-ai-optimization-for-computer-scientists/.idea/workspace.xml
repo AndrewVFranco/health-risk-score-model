@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="8743726c-f961-4223-a052-db9d931dfc5c" name="Changes" comment="Requirement C2: Compare AI model performance before and after optimization" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="11" />
+    <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Jupyter Notebook" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="working_branch" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../health-risk-score-model" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "AndrewVFranco"
+  }
+}]]></component>
+  <component name="GitLabMergeRequestFiltersHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPENED&quot;,
+    &quot;assignee&quot;: {
+      &quot;type&quot;: &quot;org.jetbrains.plugins.gitlab.mergerequest.ui.filters.GitLabMergeRequestsFiltersValue.MergeRequestsMemberFilterValue.MergeRequestsAssigneeFilterValue&quot;,
+      &quot;username&quot;: &quot;afran7&quot;,
+      &quot;fullname&quot;: &quot;Andrew Franco&quot;
+    }
+  }
+}</component>
+  <component name="GitLabMergeRequestsSettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;first&quot;: &quot;https://gitlab.com/wgu-gitlab-environment/student-repos/afran7/d682-ai-optimization-for-computer-scientists.git&quot;,
+    &quot;second&quot;: &quot;7e823755-75f5-4861-80f1-40f0080e9688&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/AndrewVFranco/health-risk-score-model.git",
+    "accountId": "f9ab0c54-c755-4c47-8dac-553393bc7339"
+  }
+}]]></component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="39Z8q7YOXcd1aTIAFZsMZEAeuPF" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;ai.playground.ignore.import.keys.banner.in.settings&quot;: &quot;true&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;task2__optimization&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/andrewfranco/Documents/JetBrains/Pycharm/d682-ai-optimization-for-computer-scientists&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-PY-253.30387.173" />
+        <option value="bundled-python-sdk-4762d8aabb82-6d6dccd035ac-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-253.30387.173" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="8743726c-f961-4223-a052-db9d931dfc5c" name="Changes" comment="" />
+      <created>1770892419625</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1770892419625</updated>
+      <workItem from="1770895757627" duration="94000" />
+      <workItem from="1770895888407" duration="19935000" />
+      <workItem from="1771249747001" duration="2469000" />
+      <workItem from="1773572490809" duration="374000" />
+      <workItem from="1773626071738" duration="128000" />
+      <workItem from="1773626203230" duration="78000" />
+    </task>
+    <task id="LOCAL-00001" summary="Requirement C1: Implemented Random Forest Algorithm">
+      <option name="closed" value="true" />
+      <created>1770964681995</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1770964681995</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Requirement C2: Verified and pushed code to remote repository">
+      <option name="closed" value="true" />
+      <created>1770964819573</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1770964819573</updated>
+    </task>
+    <task id="LOCAL-00003" summary="Requirement D2: Implemented evaluation metrics (MSE, R2)">
+      <option name="closed" value="true" />
+      <created>1770965053115</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1770965053115</updated>
+    </task>
+    <task id="LOCAL-00004" summary="Requirement D3: Generated performance result data">
+      <option name="closed" value="true" />
+      <created>1770965203665</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1770965203665</updated>
+    </task>
+    <task id="LOCAL-00005" summary="Requirement B1: Apply two optimization techniques (feature selection, hyperperamater tunining)">
+      <option name="closed" value="true" />
+      <created>1771231632233</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1771231632233</updated>
+    </task>
+    <task id="LOCAL-00006" summary="Requirement B2: Apply two regularization techniques (max depth, min samples per leaf), print best parameters">
+      <option name="closed" value="true" />
+      <created>1771231745371</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1771231745371</updated>
+    </task>
+    <task id="LOCAL-00007" summary="Requirement B3: Apply two ensemble techniques (RF-bagging, GB-boosting)">
+      <option name="closed" value="true" />
+      <created>1771231886123</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1771231886123</updated>
+    </task>
+    <task id="LOCAL-00008" summary="Requirement C1: Apply two relevant evaluation metrics (MSE, R^2)">
+      <option name="closed" value="true" />
+      <created>1771232103414</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1771232103414</updated>
+    </task>
+    <task id="LOCAL-00009" summary="Requirement C2: Compare AI model performance before and after optimization">
+      <option name="closed" value="true" />
+      <created>1771232346478</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1771232346478</updated>
+    </task>
+    <option name="localTasksCounter" value="10" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Requirement C1: Implemented Random Forest Algorithm" />
+    <MESSAGE value="Requirement C2: Verified and pushed code to remote repository" />
+    <MESSAGE value="Requirement D2: Implemented evaluation metrics (MSE, R2)" />
+    <MESSAGE value="Requirement D3: Generated performance result data" />
+    <MESSAGE value="Requirement B1: Apply two optimization techniques (feature selection, hyperperamater tunining)" />
+    <MESSAGE value="Requirement B2: Apply two regularization techniques (max depth, min samples per leaf), print best parameters" />
+    <MESSAGE value="Requirement B3: Apply two ensemble techniques (RF-bagging, GB-boosting)" />
+    <MESSAGE value="Requirement C1: Apply two relevant evaluation metrics (MSE, R^2)" />
+    <MESSAGE value="Requirement C2: Compare AI model performance before and after optimization" />
+    <option name="LAST_COMMIT_MESSAGE" value="Requirement C2: Compare AI model performance before and after optimization" />
+  </component>
+</project>
